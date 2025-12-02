@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Пушистый дом - Приют для животных</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        .nav-link.active {
+            font-weight: bold;
+            background-color: #e9ecef;
+        }
+
+        .section-highlight {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+            position: relative;
+        }
+
+        .graphic-link {
+            transition: transform 0.3s ease;
+        }
+
+        .graphic-link:hover {
+            transform: scale(1.05);
+        }
+        
+        .pet-card {
+            transition: transform 0.3s ease;
+            margin-bottom: 20px;
+        }
+        
+        .pet-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn-group .btn.active {
+            background-color: #28a745;
+            color: white;
+        }
+        
+        /* Стили для текстовых ссылок "к началу страницы" */
+        .back-to-top-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: #6c757d;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+        
+        .back-to-top-link:hover {
+            color: #28a745;
+            text-decoration: underline;
+        }
+        
+        /* Стили для навигационных вкладок */
+        .section-nav {
+            border-bottom: 1px solid #dee2e6;
+        }
+        
+        .section-nav .nav-link {
+            color: #495057;
+            border: none;
+            border-bottom: 3px solid transparent;
+            border-radius: 0;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .section-nav .nav-link:hover {
+            border-bottom: 3px solid #28a745;
+            background-color: transparent;
+        }
+        
+        .section-nav .nav-link.active {
+            background-color: transparent;
+            border-bottom: 3px solid #28a745;
+            color: #28a745;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="card card-header"
+            style="background: linear-gradient(rgba(0, 255, 0, 0.3), rgba(0, 255, 0, 0.3)), url('shelter-header.jpg'); background-size: cover; min-height: 200px;">
+            <div class="card-body d-flex align-items-center justify-content-center">
+                <h3 class="card-title text-center" style="color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+                    Пушистый дом<br>Приют для животных
+                </h3>
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"> <a class="nav-link active" href="./index.html">Главная страница</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="./pets.html">Наши питомцы</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="./adopt.html">Забрать домой</a></li>
+                </ul>
+            </div>
+
+            <div class="card-body">
+                <!-- Навигация внутри страницы -->
+                <div class="d-flex justify-content-center mb-4">
+                    <ul class="nav section-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#section_1">Наша философия</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_2">Программы помощи</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_3">Как помочь</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <h5 class='card-title text-center' id='top_of_page'>Добро пожаловать в приют "Пушистый дом"</h5>
+
+                <!-- Графическая гиперссылка -->
+                <div class="text-center mb-4">
+                    <a href="#section_3" class="graphic-link">
+                        <img src="images/pets-together.jpg" alt="Как помочь приюту" class="img-fluid rounded"
+                            style="max-height: 150px;">
+                        <div class="mt-2">
+                            <small class="text-muted">Нажмите, чтобы узнать, как вы можете помочь</small>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Раздел 1 -->
+                <div class="section-highlight" id="section_1">
+                    <h6 class="card-subtitle mb-3">Наша философия и подход к заботе о животных</h6>
+                    <p class="card-text">В "Пушистом доме" мы верим, что каждое животное заслуживает не просто крыши над головой, а настоящего дома, наполненного любовью и заботой. Наш приют был основан в 2010 году группой единомышленников, которые понимали, что спасение животных - это не просто акт милосердия, а ответственность перед теми, кто не может позаботиться о себе сам.</p>
+                    <p class="card-text">Мы стремимся создать среду, где животные не просто ждут новых хозяев, а проходят полноценную реабилитацию - как физическую, так и психологическую. Наша команда включает не только ветеринаров и кинологов, но и зоопсихологов, которые помогают питомцам преодолеть травмы прошлого и научиться доверять людям снова.</p>
+                    <p class="card-text">Особое внимание мы уделяем пожилым животным и тем, кто имеет проблемы со здоровьем. Для них созданы специальные условия содержания, обеспечивающие комфорт и необходимый уход. Мы гордимся тем, что находим дома даже для самых "сложных" случаев, когда другие приюты часто отказываются.</p>
+                    <div class="text-center">
+                        <a href="#top_of_page" class="back-to-top-link">к началу страницы</a>
+                    </div>
+                </div>
+
+                <!-- Раздел 2 -->
+                <div class="section-highlight mt-4" id="section_2">
+                    <h6 class="card-subtitle mb-3">Программы помощи и волонтерства</h6>
+                    <p class="card-text">Наша деятельность многогранна и включает несколько ключевых направлений:</p>
+                    <p><strong>Программа "Спасение"</strong> - оперативное реагирование на сообщения о животных в беде, выезды по городу и области для спасения питомцев из опасных условий.</p>
+                    <p><strong>Программа "Здоровье"</strong> - полный ветеринарный контроль, включающий не только лечение, но и профилактические осмотры, вакцинацию, стерилизацию и диспансеризацию.</p>
+                    <p><strong>Программа "Реабилитация"</strong> - индивидуальные планы восстановления для животных с физическими и психологическими травмами, включая работу с кинологами и фелинологами.</p>
+                    <p><strong>Программа "Временный дом"</strong> - сеть временных передержек для животных, которые нуждаются в особом уходе или не могут находиться в условиях приюта.</p>
+                    <p><strong>Программа "Образование"</strong> - проведение лекций и мастер-классов по ответственному отношению к животным в школах и вузах.</p>
+                    <p><strong>Программа "Пенсионеры"</strong> - специальные условия для пожилых животных, включая паллиативный уход и поиск домов престарелых для питомцев.</p>
+                    <p class="card-text">Мы активно развиваем волонтерское движение и приглашаем всех желающих присоединиться к нашей команде. Волонтеры проходят специальное обучение и могут выбрать направление деятельности по своим интересам и возможностям.</p>
+                    <div class="text-center">
+                        <a href="#top_of_page" class="back-to-top-link">к началу страницы</a>
+                    </div>
+                </div>
+
+                <!-- Раздел 3 -->
+                <div class="section-highlight mt-4" id="section_3">
+                    <h6 class="card-subtitle mb-3">Как вы можете помочь приюту</h6>
+                    <p class="card-text">Наша работа была бы невозможна без поддержки неравнодушных людей. Есть множество способов помочь нашим подопечным, даже если у вас нет возможности взять животное домой.</p>
+                    
+                    <p><strong>Волонтерство</strong> - это не только уход за животными в приюте. Вы можете помогать с транспортировкой, организацией мероприятий, фотографией животных для сайта, ведением социальных сетей или профессиональными навыками (юридическими, маркетинговыми, строительными).</p>
+                    
+                    <p><strong>Передержка</strong> - если у вас есть возможность временно приютить животное у себя дома, это значительно увеличивает его шансы на постоянное устройство. Мы обеспечиваем всех передержек кормом, лекарствами и необходимыми консультациями.</p>
+                    
+                    <p><strong>Финансовая помощь</strong> - любые пожертвования идут на лечение, корм и содержание животных. Мы публикуем полный финансовый отчет каждый квартал, чтобы вы могли видеть, на что именно были потрачены средства.</p>
+                    
+                    <p><strong>Материальная помощь</strong> - нам всегда нужны корма, лекарства, поводки, ошейники, лежаки, игрушки и другие предметы для ухода за животными. На сайте есть актуальный список необходимого.</p>
+                    
+                    <p><strong>Информационная поддержка</strong> - рассказывайте о наших подопечных в социальных сетях, приходите на наши мероприятия, распространяйте информацию среди друзей и коллег. Иногда один репост может спасти жизнь.</p>
+                    
+                    <p class="card-text mt-3">Каждая, даже самая маленькая помощь, имеет огромное значение для наших подопечных. Вместе мы можем сделать жизнь бездомных животных лучше и подарить им шанс на счастливую жизнь в любящей семье.</p>
+                    
+                    <div class="text-center">
+                        <a href="#top_of_page" class="back-to-top-link">к началу страницы</a>
+                    </div>
+                </div>
+
+                <!-- Изображение с комментарием -->
+                <div class="text-center mt-5">
+                    <img src="images/happy-pets.jpg" alt="Счастливые питомцы в приюте" class="img-fluid rounded"
+                        style="max-height: 300px;">
+                    <div class="mt-2">
+                        <small class="text-muted">Наши подопечные ждут своих хозяев - каждый из них заслуживает любящую семью и теплый дом</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="card card-footer">
+            <div class="card-body text-center">
+                <p>© 2025 Пушистый дом - Приют для животных</p>
+                <p>Контактный телефон: +7 (123) 456-78-90</p>
+                <p>Адрес: г. Москва, ул. Доброты, д. 15</p>
+            </div>
+        </footer>
+    </div>
+
+    <script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Подсветка активного раздела при скролле
+        document.addEventListener('DOMContentLoaded', function () {
+            const sections = document.querySelectorAll('.section-highlight');
+            const navLinks = document.querySelectorAll('.section-nav .nav-link');
+
+            window.addEventListener('scroll', function () {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= (sectionTop - 100)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            
+            // Плавная прокрутка при клике на навигационные ссылки
+            document.querySelectorAll('.section-nav .nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
