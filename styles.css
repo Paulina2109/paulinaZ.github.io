@@ -1,0 +1,78 @@
+/* Основные стили для всех страниц */
+.nav-link.active {
+    font-weight: bold;
+    background-color: #e9ecef;
+}
+
+/* Стили для главной страницы */
+.section-highlight {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #28a745;
+    position: relative;
+}
+
+.graphic-link {
+    transition: transform 0.3s ease;
+}
+
+.graphic-link:hover {
+    transform: scale(1.05);
+}
+
+.pet-card {
+    transition: transform 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.pet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn-group .btn.active {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Стили для текстовых ссылок "к началу страницы" */
+.back-to-top-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.back-to-top-link:hover {
+    color: #28a745;
+    text-decoration: underline;
+}
+
+/* Стили для навигационных вкладок */
+.section-nav {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.section-nav .nav-link {
+    color: #495057;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.section-nav .nav-link:hover {
+    border-bottom: 3px solid #28a745;
+    background-color: transparent;
+}
+
+.section-nav .nav-link.active {
+    background-color: transparent;
+    border-bottom: 3px solid #28a745;
+    color: #28a745;
+    font-weight: bold;
+}
